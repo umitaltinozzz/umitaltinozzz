@@ -4,7 +4,7 @@
 
 ### Computer Engineering Student | Software Developer | Product-Focused Builder
 
-I build SaaS products, dashboards, mobile apps, data-driven tools, and AI-assisted business software.
+I build software products and run open experiments on how AI systems behave.
 
 [![Email](https://img.shields.io/badge/Email-umitaltinozz%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:umitaltinozz@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-umitaltinozzz-181717?style=for-the-badge&logo=github)](https://github.com/umitaltinozzz)
@@ -23,6 +23,23 @@ My work is usually product-oriented: I define the problem, design the flow, buil
 I am especially interested in SaaS dashboards, admin panels, mobile applications, GIS/data-driven tools, API integrations, and AI-assisted automation for business workflows.
 
 > Public repositories here mostly include completed portfolio projects and technical prototypes. Ongoing commercial work, active client projects, and projects still used by customers are kept private due to confidentiality and maintenance responsibilities.
+
+## Research
+
+### [DocBenchTR](https://github.com/umitaltinozzz/docbenchtr)
+
+An open benchmark of 21 retrieval (RAG) methods on 20 long Turkish PDFs, 3,866 pages in total, with 750 questions.
+
+- Simple hybrid search (BM25 + dense vectors) put 90.1% of the evidence in the top 5 pages, ahead of every tree, graph and agent method tested.
+- Aggregate result tables, code, limitations and known problems are public. Test questions are kept private so the test set stays usable.
+
+[Interactive results](https://umitaltinozzz.github.io/docbenchtr/en/) | [Türkçe site](https://umitaltinozzz.github.io/docbenchtr/) | [Methodology](https://github.com/umitaltinozzz/docbenchtr/blob/main/docs/methodology.md)
+
+### [Measurement Invariance in LLM Agents](https://github.com/umitaltinozzz/measurement-invariance)
+
+*Exploratory pilot.* When a sensor is replaced and its readings shift, does a language model wrongly report that the real world changed? The first run met its stop condition and the second was exploratory, so there is no confirmed result yet. Both runs are documented in the repository.
+
+---
 
 ## Companies
 
@@ -101,7 +118,7 @@ Companies I founded and run:
 - API integrations, authentication flows, file/media storage, and deployment setup
 - AI-assisted review analysis, response generation, content workflows, and dashboard insights
 - GIS/map-based interfaces, geospatial search, and open-data prototypes
-## Pinned Projects
+## Selected Software Projects
 
 ### [Earthquake Road Risk Model](https://github.com/umitaltinozzz/earthquake-road-risk-model)
 
@@ -174,7 +191,6 @@ National drug inventory and pharmacy locator for Turkey with geospatial search a
 | Project | Description | Tech |
 | --- | --- | --- |
 | [Mini Booking](https://github.com/umitaltinozzz/mini-booking) | Modern booking and appointment platform with a SaaS-style product experience | Next.js, React, TypeScript |
-| [Mutfak Software](https://github.com/umitaltinozzz/mutfak-software) | Restaurant-focused review and reputation management SaaS concept | Next.js, Prisma, PostgreSQL, OpenAI API |
 | [Valet Management](https://github.com/umitaltinozzz/valet-management) | QR-based valet and hospitality management system | React, FastAPI, PostgreSQL |
 | [Prompt Vault](https://github.com/umitaltinozzz/prompt-vault) | Self-hosted prompt and AI workflow asset manager | Next.js, Prisma, PostgreSQL |
 | [Venue Picker](https://github.com/umitaltinozzz/venue-picker) | Mobile-first venue discovery and decision-making app | React Native, Expo, Go, Supabase |
@@ -197,13 +213,6 @@ My current engineering direction is centered around:
 I care about the full product path: problem definition, user flow, interface design, backend logic, deployment, and iteration.
 
 Most of my projects start from a real business or operational problem. The goal is not only to build working code, but to shape it into something that can be used, tested, maintained, and later expanded into a real product.
-
-## GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umitaltinozzz&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umitaltinozzz&layout=compact&theme=github_dark&hide_border=true" />
-</p>
 
 ## Contact
 
